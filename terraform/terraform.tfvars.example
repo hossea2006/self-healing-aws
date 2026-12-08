@@ -1,0 +1,11 @@
+# Copy to terraform.tfvars and edit. terraform.tfvars is git-ignored.
+
+aws_region    = "us-east-1"
+project_name  = "self-healing"
+desired_count = 2
+
+# Get an email when a task goes unhealthy (confirm the subscription email AWS sends).
+alert_email = ""
+
+# ARM64 for images built on Apple Silicon, X86_64 for amd64 images.
+cpu_architecture = "ARM64"
